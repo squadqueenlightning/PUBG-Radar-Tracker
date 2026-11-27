@@ -11,8 +11,6 @@ Admin loader, PUBG, INSERT. Windows 10/11, Steam.
 
 ## FAQ
 
-## FAQ
-
 **External or internal?** Read the first line.
 
 **Free?** Yes, no key.
@@ -23,19 +21,13 @@ Admin loader, PUBG, INSERT. Windows 10/11, Steam.
 
 ## Notes
 
-## Notes
-
 - keep loader and config.json together
 - close other overlays before attaching
 - first launch after a patch is slower while offsets load
 
 ## Architecture
 
-## Architecture
-
 The loader stays outside the client, reads through a handle and paints its own overlay. Nothing is injected, so a game crash never takes the tool with it.
-
-## Troubleshooting
 
 ## Troubleshooting
 
@@ -51,13 +43,9 @@ The loader stays outside the client, reads through a handle and paints its own o
 
 ## Compatibility
 
-## Compatibility
-
 - Windows 10 21H2 and newer, Windows 11
 - borderless and windowed fullscreen
 - 16:9 and 21:9, DPI up to 150%
-
-## Visual tuning
 
 ## Visual tuning
 
